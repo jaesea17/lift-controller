@@ -1,0 +1,18 @@
+# Vivado generated files
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.jou
+*.log
+*.str
+.Xil/
+
+# MPLAB X generated files
+build/
+dist/
+nbproject/private/
+*.hex
+*.elf
+*.o
